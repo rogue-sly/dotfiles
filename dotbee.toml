@@ -10,7 +10,6 @@ termux = "./profiles/termux"
 fastfetch = { src = "{global}/fastfetch", dst = "{cfg}/fastfetch" }
 git = { src = "{global}/git", dst = "{cfg}/git" }
 lf = { src = "{global}/lf", dst = "{cfg}/lf" }
-newsboat = { src = "{global}/newsboat", dst = "{cfg}/newsboat" }
 nvim = { src = "{global}/nvim/", dst = "{cfg}/nvim" }
 wallpapers = { src = "wallpapers", dst = "~/.local/share/wallpapers" }
 
