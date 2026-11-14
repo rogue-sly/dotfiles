@@ -2,7 +2,7 @@
 
 [vars]
 cfg = "~/.config"
-global = "./profiles/global"
+global = "./profiles/_global"
 den = "./profiles/den"
 termux = "./profiles/termux"
 

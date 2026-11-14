@@ -1,13 +1,10 @@
 [tools]
 # lsp
-# "dotnet:roslyn-language-server" = { version = "latest", prerelease = true }
+"dotnet:roslyn-language-server" = { version = "latest", prerelease = true }
 "github:neocmakelsp/neocmakelsp" = "latest"
 "github:JCWasmx86/MesonLSP" = "latest"
-"github:latex-lsp/texlab" = "latest"
 lua-language-server = "latest"
-tinymist = "latest"
 tombi = "latest"
-websocat = "latest"
 
 # fmt
 oxfmt = "latest"

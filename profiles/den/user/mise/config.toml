@@ -12,14 +12,12 @@ delta = "latest"
 "github:matthart1983/netwatch" = "latest"
 "github:mroboff/vm-curator" = "latest"
 "github:rogue-sly/dotbee" = "latest"
-"github:scipenai/tylax" = "latest"
+"github:tzfm/rustel" = "latest"
 gitleaks = "latest"
 gopass = "latest"
 opencode = "latest"
 tealdeer = "latest"
 trufflehog = "latest"
-typst = "latest"
-typstyle = "latest"
 usql = "latest"
 zoxide = "latest"
 
@@ -27,7 +25,11 @@ zoxide = "latest"
 auto_install = true
 lockfile = true
 activate_shims = false
-disable_backends = ["npm", "asdf"]  # unsafe af to install from these
+disable_backends = [
+  # unsafe af to install from these
+  "npm",
+  "asdf",
+]
 
 # backends
 cargo = { binstall = true }
