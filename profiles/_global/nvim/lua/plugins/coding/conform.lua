@@ -49,18 +49,18 @@ return {
                 bash = { "shfmt" },
                 fish = { "fish_indent" },
                 -- web stuff
-                -- html = { "oxfmt" },
-                -- css = { "oxfmt" },
-                -- javascript = { "oxfmt" },
-                -- typescript = { "oxfmt" },
-                -- svelte = { "oxfmt" },
+                html = { "oxfmt" },
+                css = { "oxfmt" },
+                javascript = { "oxfmt" },
+                typescript = { "oxfmt" },
+                svelte = { "oxfmt" },
                 -- markup/doc
-                -- markdown = { "oxfmt" },
+                markdown = { "rumdl" },
                 typst = { "typstyle" },
                 -- data/config
-                -- json = { "oxfmt" },
-                -- jsonc = { "oxfmt" },
-                -- yaml = { "oxfmt" },
+                json = { "jq" },
+                jsonc = { "jq" },
+                yaml = {"yq"},
                 -- etc
                 meson = { "meson" },
             },

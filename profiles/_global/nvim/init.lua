@@ -1,8 +1,7 @@
 -- global settings
 vim.g.settings = {
-    ---@type ThemeName
     ---@readonly
-    theme = "duskfox",
+    theme = "kanagawa-wave",
 }
 
 -- load vim options, lazy.nvim, keymaps, autocmds
@@ -13,23 +12,18 @@ vim.cmd.colorscheme(vim.g.settings.theme)
 
 -- language server configs to enable
 vim.lsp.enable({
-    -- programming
-    "clangd",
+    --- programming
     "lua_ls",
     "rust_analyzer",
     "vtsls",
-    -- shell
-    "bashls",
+    --- shell
+    "shuck",
     "fish_lsp",
-    -- doc
+    --- doc
     "texlab",
     "tinymist",
-    -- web
-    "svelte",
-    -- etc
+    --- etc
     "mesonlsp",
     "mise",
-    "neocmake",
-    "nixd",
     "tombi",
 })

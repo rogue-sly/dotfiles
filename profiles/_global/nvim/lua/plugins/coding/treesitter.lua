@@ -1,6 +1,5 @@
 ---@type LazySpec
 return {
-    -- treesitter-nvim
     {
         "nvim-treesitter/nvim-treesitter",
         branch = "main",
@@ -68,4 +67,5 @@ return {
             })
         end,
     },
+    { "nvim-treesitter/nvim-treesitter-context", opts = {} },
 }

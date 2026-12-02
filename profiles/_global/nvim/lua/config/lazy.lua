@@ -34,7 +34,7 @@ require("lazy").setup({
         { import = "plugins.misc.debug" }, -- debugging support
         { import = "plugins.misc.obsidian" }, -- obsidian integration
         { import = "plugins.misc.rustel" }, -- strudel
-        { import = "plugins.misc.sql" }, -- databases
+        { import = "plugins.misc.sqmeow" }, -- databases
     },
     checker = { enabled = false },
     defaults = { version = "*" },
