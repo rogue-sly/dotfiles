@@ -3,11 +3,14 @@
 "dotnet:roslyn-language-server" = { version = "latest", prerelease = true }
 "github:neocmakelsp/neocmakelsp" = "latest"
 "github:JCWasmx86/MesonLSP" = "latest"
+"github:ewhauser/shuck" = "latest"
+"github:rust-glancer/rust-glancer" = "latest"
 lua-language-server = "latest"
 tombi = "latest"
 
 # fmt
 oxfmt = "latest"
+rumdl = "latest"
 shfmt = "latest"
 stylua = "latest"
 
