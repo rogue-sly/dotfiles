@@ -60,7 +60,7 @@ return {
                 -- data/config
                 json = { "jq" },
                 jsonc = { "jq" },
-                yaml = {"yq"},
+                yaml = { "yq" },
                 -- etc
                 meson = { "meson" },
             },
