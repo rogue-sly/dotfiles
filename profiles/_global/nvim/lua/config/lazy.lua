@@ -1,5 +1,3 @@
----@diagnostic disable: missing-parameter
--- NOTE: bootstrap lazy.nvim
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not vim.uv.fs_stat(lazypath) then
     local lazyrepo = "https://github.com/folke/lazy.nvim.git"
@@ -19,7 +17,30 @@ vim.opt.rtp:prepend(lazypath)
 require("lazy").setup({
     spec = {
         -- data only plugins
-        { "neovim/nvim-lspconfig", version = false },
+        { "neovim/nvim-lspconfig", version = false }, -- lsp
+        { -- theme
+            "EdenEast/nightfox.nvim",
+            version = false,
+            lazy = false,
+            priority = 1000,
+            opts = {
+                groups = {
+                    all = {
+                        -- treesitter-context
+                        TreesitterContext = { bg = "bg2" },
+                        TreesitterContextLineNumber = { fg = "fg3", bg = "bg0" },
+                        TreesitterContextBottom = { sp = "bg4", style = "underline" },
+                        TreesitterContextLineNumberBottom = { link = "TreesitterContextBottom" },
+                        TreesitterContextSeparator = { fg = "bg4" },
+                        -- darker status column
+                        LineNr = { bg = "bg0" },
+                        CursorLineNr = { bg = "bg0" },
+                        SignColumn = { bg = "bg0" },
+                        FoldColumn = { bg = "bg0" },
+                    },
+                },
+            },
+        },
         -- essential plugins
         { import = "plugins.ui" }, -- colorschemes, improved lsp UI and more
         { import = "plugins.editor" }, -- fuzzy finder, filetree, git integration & more
@@ -33,8 +54,6 @@ require("lazy").setup({
         --- etc
         { import = "plugins.misc.debug" }, -- debugging support
         { import = "plugins.misc.obsidian" }, -- obsidian integration
-        { import = "plugins.misc.rustel" }, -- strudel
-        { import = "plugins.misc.sqmeow" }, -- databases
     },
     checker = { enabled = false },
     defaults = { version = "*" },

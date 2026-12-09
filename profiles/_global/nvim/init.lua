@@ -1,13 +1,13 @@
 -- global settings
 vim.g.settings = {
     ---@readonly
-    theme = "kanagawa-wave",
+    theme = "duskfox",
 }
 
 -- load vim options, lazy.nvim, keymaps, autocmds
 require("config")
 
--- choose colorscheme
+-- load colorscheme
 vim.cmd.colorscheme(vim.g.settings.theme)
 
 -- language server configs to enable
