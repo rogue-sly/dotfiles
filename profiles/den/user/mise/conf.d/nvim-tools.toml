@@ -14,5 +14,8 @@ rumdl = "latest"
 shfmt = "latest"
 stylua = "latest"
 
+# dbg
+"github:Samsung/netcoredbg" = "latest"
+
 # etc (required by nvim plugins)
 lazygit = "latest"
