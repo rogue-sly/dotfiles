@@ -65,7 +65,7 @@ vim.keymap.set("n", "<C-w><", "<cmd>vertical resize -5<cr>", opts)
 opts.desc = "quit & save"
 vim.keymap.set("n", "<leader>qq", "<cmd>wqa<cr>", opts)
 
-opts.desc = "quit witout saving"
+opts.desc = "quit without saving"
 vim.keymap.set("n", "<leader>qQ", "<cmd>qa!<cr>", opts)
 
 opts.desc = "restart editor"
