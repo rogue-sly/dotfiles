@@ -10,11 +10,11 @@ return {
         workspaces = {
             {
                 name = "mind",
-                path = "~/Documents/Vaults/Mind",
+                path = "~/Documents/Vaults/mind",
             },
             {
                 name = "univerisy",
-                path = "~/Documents/Vaults/University",
+                path = "~/Documents/Vaults/uni",
             },
         },
     },

@@ -44,11 +44,10 @@ function update-everything
         echo "mise not installed, skipping"
     end
 
-    if type -q nix
-        echo "Updating nix packages..."
-        nix profile upgrade --all
+    if type -q nvim
+        echo "Updating neovim plugins"
+        nvim --headless "+Lazy! update" +qa
     else
-        echo "nix not installed, skipping"
+        echo "nvim not installed, skipping"
     end
-
 end
