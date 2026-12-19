@@ -48,7 +48,6 @@ vim.o.listchars = "tab: ,space:."
 vim.o.autoread = true
 vim.o.autowrite = false
 vim.o.undofile = true
-vim.o.clipboard = "unnamedplus"
 vim.o.exrc = true
 vim.o.wrap = false
 vim.o.scrolloff = 5
@@ -68,4 +67,3 @@ vim.diagnostic.config({
 
 -- WARN: enable experimental UI features
 require("vim._core.ui2").enable({})
-vim.o.cmdheight = 0

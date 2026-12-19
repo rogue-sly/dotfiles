@@ -16,44 +16,19 @@ vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
     spec = {
-        -- data only plugins
+        --- data only plugins
         { "neovim/nvim-lspconfig", version = false }, -- lsp
-        { -- theme
-            "EdenEast/nightfox.nvim",
-            version = false,
-            lazy = false,
-            priority = 1000,
-            opts = {
-                groups = {
-                    all = {
-                        -- treesitter-context
-                        TreesitterContext = { bg = "bg2" },
-                        TreesitterContextLineNumber = { fg = "fg3", bg = "bg0" },
-                        TreesitterContextBottom = { sp = "bg4", style = "underline" },
-                        TreesitterContextLineNumberBottom = { link = "TreesitterContextBottom" },
-                        TreesitterContextSeparator = { fg = "bg4" },
-                        -- darker status column
-                        LineNr = { bg = "bg0" },
-                        CursorLineNr = { bg = "bg0" },
-                        SignColumn = { bg = "bg0" },
-                        FoldColumn = { bg = "bg0" },
-                    },
-                },
-            },
-        },
-        -- essential plugins
+        { "EdenEast/nightfox.nvim", version = false, lazy = false, priority = 1000, opts = {} },
+        --- essential plugins
         { import = "plugins.ui" }, -- colorschemes, improved lsp UI and more
         { import = "plugins.editor" }, -- fuzzy finder, filetree, git integration & more
-        { import = "plugins.coding" }, -- code completion, formatting, linting, etc...
-        -- other (removable plugins)
+        { import = "plugins.coding" }, -- code completion, formatting, etc...
         --- better language support
-        { import = "plugins.misc.lang.jls" }, -- Java
         { import = "plugins.misc.lang.markdown" }, -- Markdown
         { import = "plugins.misc.lang.roslyn" }, -- C#
-        { import = "plugins.misc.lang.typst" }, -- Typst
         --- etc
-        { import = "plugins.misc.debug" }, -- debugging support
         { import = "plugins.misc.obsidian" }, -- obsidian integration
+        { "vyfor/cord.nvim" },
     },
     checker = { enabled = false },
     defaults = { version = "*" },

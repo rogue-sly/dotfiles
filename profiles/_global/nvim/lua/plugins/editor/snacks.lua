@@ -196,6 +196,21 @@ return {
             end,
             desc = "Undo History",
         },
+        {
+            "<leader>sm",
+            function()
+                Snacks.picker.marks()
+            end,
+            desc = "Marks",
+        },
+        {
+            "<leader>sr",
+            function()
+                Snacks.picker.registers()
+            end,
+            desc = "Marks",
+        },
+
         -- Explorer
         {
             "<leader>e",

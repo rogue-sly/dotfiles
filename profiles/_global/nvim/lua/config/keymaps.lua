@@ -1,34 +1,6 @@
 ---@type vim.keymap.set.Opts
 local opts = { noremap = true, silent = true }
 
--- Clipboard related stuff
--- DELETE
-vim.keymap.set({ "n", "v" }, "d", '"_d', opts)
--- DELETE LINE
-vim.keymap.set("n", "dd", '"_dd', opts)
--- DELETE TILL END OF LINE
-vim.keymap.set("n", "D", '"_D', opts)
-
--- CHANGE
-vim.keymap.set({ "n", "v" }, "c", '"_c', opts)
--- CHANGE LINE
-vim.keymap.set("n", "cc", '"_cc', opts)
--- CHANGE TILL END OF LINE
-vim.keymap.set("n", "C", '"_C', opts)
-
--- CUT
-vim.keymap.set({ "n", "v" }, "x", "d", opts)
--- CUT LINE
-vim.keymap.set("n", "xx", "dd", opts)
--- CUT TILL END OF LINE
-vim.keymap.set("n", "X", "D", opts)
-
--- SELECT
-vim.keymap.set({ "n", "v" }, "s", '"_s', opts)
--- SELECT LINE
-vim.keymap.set("n", "S", '"_S', opts)
-
--- Actual Keymaps
 opts.desc = "write file"
 vim.keymap.set("n", "<leader>ww", "<cmd>w<cr>", opts)
 

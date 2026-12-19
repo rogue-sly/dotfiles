@@ -17,7 +17,6 @@ vim.lsp.enable({
     "rust_analyzer",
     "vtsls",
     --- shell
-    "shuck",
     "fish_lsp",
     --- doc
     "texlab",
