@@ -37,7 +37,7 @@ return {
                 end
                 return { timeout_ms = 1000, lsp_format = "fallback" }
             end,
-            default_format_opts = { lsp_format = "fallback" },
+            default_format_opts = { lsp_format = "fallback", stop_after_first = true },
             formatters_by_ft = {
                 -- programming
                 c = { "clang-format" },
@@ -55,7 +55,7 @@ return {
                 typescript = { "oxfmt" },
                 svelte = { "oxfmt" },
                 -- markup/doc
-                markdown = { "rumdl" },
+                markdown = { "oxfmt", "rumdl" },
                 typst = { "typstyle" },
                 -- data/config
                 json = { "jq" },
