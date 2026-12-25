@@ -4,7 +4,6 @@ set -g fish_greeting # disable annoying greeting
 # env vars
 set -gx EDITOR nvim
 set -gx VISUAL nvim
-set -gx GIT_PAGER delta
 set -gx DOCKER_HOST unix:///run/user/(id -u)/podman/podman.sock
 set -gx LEDGER_FILE ~/Documents/Finance/main.journal
 
