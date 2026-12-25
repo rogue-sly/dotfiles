@@ -277,6 +277,14 @@ return {
             mode = { "n", "t" },
         },
         {
+            "<c-.>",
+            function()
+                Snacks.terminal.open(nil, { interactive = true, win = { height = 5 } })
+            end,
+            desc = "Open a new Terminal",
+            mode = { "n", "t" },
+        },
+        {
             "<leader>rb",
             function()
                 Snacks.terminal("btop", { win = { position = "float" } })
