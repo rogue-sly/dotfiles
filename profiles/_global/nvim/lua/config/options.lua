@@ -31,9 +31,6 @@ vim.o.shiftwidth = 4
 vim.o.smartindent = true
 vim.o.softtabstop = 4
 vim.o.tabstop = 4
---- spell checker
-vim.o.spell = false
-vim.o.spelllang = "en_us"
 --- terminal
 vim.o.termguicolors = true
 vim.o.termsync = true
@@ -64,6 +61,3 @@ vim.diagnostic.config({
     virtual_lines = false,
     virtual_text = true,
 })
-
--- WARN: enable experimental UI features
-require("vim._core.ui2").enable({})
