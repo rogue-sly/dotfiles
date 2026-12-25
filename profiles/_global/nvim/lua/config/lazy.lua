@@ -28,7 +28,11 @@ require("lazy").setup({
         { import = "plugins.misc.lang.roslyn" }, -- C#
         --- etc
         { import = "plugins.misc.obsidian" }, -- obsidian integration
-        { "vyfor/cord.nvim" },
+        {
+            "vyfor/cord.nvim",
+            ---@type CordConfig
+            opts = { enabled = false },
+        },
     },
     checker = { enabled = false },
     defaults = { version = "*" },
