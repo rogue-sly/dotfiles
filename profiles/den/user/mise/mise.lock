@@ -48,6 +48,7 @@ specifiers = ["latest"]
 
 [tools.delta."platforms.linux-x64"]
 checksum = "sha256:a2d476b8091d655b8d4b5097935a01849938d16864548ac2cfd4191ebe240752"
+checksum_source = "mise-versions"
 url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901655507"
 
@@ -68,14 +69,14 @@ url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606262"
 provenance = "github-attestations"
 
 [[tools."github:DokaDev/datarig"]]
-version = "0.54.0"
+version = "0.61.0"
 backend = "github:DokaDev/datarig"
 specifiers = ["latest"]
 
 [tools."github:DokaDev/datarig"."platforms.linux-x64"]
-checksum = "sha256:f93837dfef6d9ec58177ece559c4adb7884cf104039089b31720cb6237d5861d"
-url = "https://github.com/DokaDev/datarig/releases/download/v0.54.0/datarig-v0.54.0-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/DokaDev/datarig/releases/assets/900973861"
+checksum = "sha256:6d69108b7de09315655cbdbfdab2144ebd1b9a6dc19b3f7bc71b74289dd0f75d"
+url = "https://github.com/DokaDev/datarig/releases/download/v0.61.0/datarig-v0.61.0-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/DokaDev/datarig/releases/assets/931648437"
 
 [[tools."github:JCWasmx86/MesonLSP"]]
 version = "5.0.4"
@@ -87,16 +88,6 @@ checksum = "sha256:e6e604773eb40adee31c48a6c00333c1baaba4468acbc18d285da9caef7ac
 checksum_source = "mise-versions"
 url = "https://github.com/JCWasmx86/mesonlsp/releases/download/v5.0.4/mesonlsp-x86_64-unknown-linux-musl.zip"
 url_api = "https://api.github.com/repos/JCWasmx86/mesonlsp/releases/assets/507312509"
-
-[[tools."github:MrDaveun/Rusys"]]
-version = "0.5.1"
-backend = "github:MrDaveun/Rusys"
-specifiers = ["latest"]
-
-[tools."github:MrDaveun/Rusys"."platforms.linux-x64"]
-checksum = "sha256:41b6d2e5f803bec23c38513163148bf829fa6175ba7dd8190648d165fc6b214e"
-url = "https://github.com/MrDaveun/Rusys/releases/download/v0.5.1/rusys-linux-x86_64.tar.gz"
-url_api = "https://api.github.com/repos/MrDaveun/Rusys/releases/assets/902415360"
 
 [[tools."github:RivoLink/leaf"]]
 version = "1.29.4"
@@ -204,16 +195,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/rogue-sly/dotbee/releases/download/v1.0.0/dotbee-linux-x86_64"
 url_api = "https://api.github.com/repos/rogue-sly/dotbee/releases/assets/546148612"
 
-[[tools."github:rust-glancer/rust-glancer"]]
-version = "0.5.3"
-backend = "github:rust-glancer/rust-glancer"
-specifiers = ["latest"]
-
-[tools."github:rust-glancer/rust-glancer"."platforms.linux-x64"]
-checksum = "sha256:9b17cbfec5143d36540339d6dfcfaf935ae4b061fa4ecdcc6188f1f0db1633d9"
-url = "https://github.com/rust-glancer/rust-glancer/releases/download/v0.5.3/rust-glancer-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/rust-glancer/rust-glancer/releases/assets/830792556"
-
 [[tools."github:scipenai/tylax"]]
 version = "0.3.8"
 backend = "github:scipenai/tylax"
@@ -247,14 +228,14 @@ url = "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v
 url_api = "https://api.github.com/repos/godotengine/godot/releases/assets/861925171"
 
 [[tools.gopass]]
-version = "1.18.0"
+version = "1.18.2"
 backend = "aqua:gopasspw/gopass"
 specifiers = ["latest"]
 
 [tools.gopass."platforms.linux-x64"]
-checksum = "sha256:57650430818f076dc8a0bf3277c733e2498d8ac6a6a897fad5d719c97a0219de"
-url = "https://github.com/gopasspw/gopass/releases/download/v1.18.0/gopass-1.18.0-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gopasspw/gopass/releases/assets/900919014"
+checksum = "sha256:9d7adce4fc75e111274064a5f005e569d7b3334b76253ab955a11b519b58d619"
+url = "https://github.com/gopasspw/gopass/releases/download/v1.18.2/gopass-1.18.2-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gopasspw/gopass/releases/assets/920893438"
 provenance = "cosign"
 
 [[tools.lazygit]]
@@ -278,7 +259,7 @@ url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/873950917"
 
 [[tools.opencode]]
-version = "2.6.4"
+version = "2.6.7"
 backend = "github:anomalyco/opencode"
 specifiers = ["latest"]
 
@@ -286,9 +267,9 @@ specifiers = ["latest"]
 version_prefix = "v"
 
 [tools.opencode."platforms.linux-x64"]
-checksum = "sha256:df2551f1e95cb7f2a2582643303693faf09d0cda16689d5f9f7b1ff380bdd170"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/900785811"
+checksum = "sha256:528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920878750"
 provenance = "github-attestations"
 
 [[tools.pandoc]]
@@ -303,14 +284,14 @@ url_api = "https://api.github.com/repos/jgm/pandoc/releases/assets/894580987"
 provenance = "github-attestations"
 
 [[tools.rumdl]]
-version = "0.4.2"
+version = "0.4.4"
 backend = "aqua:rvben/rumdl"
 specifiers = ["latest"]
 
 [tools.rumdl."platforms.linux-x64"]
-checksum = "sha256:7aca5b15811abc34ce1a235d73b0936900a37dd09b639604f874f7d350610a92"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.2/rumdl-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/864681790"
+checksum = "sha256:ca0b6e1508e57ff0dfb370ac6567e08a969a8e89354b31ab41bbf3554e68388e"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763908"
 provenance = "github-attestations"
 
 [[tools.shfmt]]
@@ -324,14 +305,14 @@ url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux
 url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/817762022"
 
 [[tools.starship]]
-version = "1.28.0"
+version = "1.28.1"
 backend = "aqua:starship/starship"
 specifiers = ["latest"]
 
 [tools.starship."platforms.linux-x64"]
-checksum = "sha256:354eb37cf2e7ccbaead900d07e7b2f20e3e981ad0b2e6ea1390572fc5cb1d136"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/starship/starship/releases/assets/841245351"
+checksum = "sha256:8bff47a7f67f38cd540eb2de91e7a9664b23653de6721484e248e86aa948a0b0"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013920"
 
 [[tools.stylua]]
 version = "2.7.0"
@@ -365,25 +346,25 @@ url = "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.14/tin
 url_api = "https://api.github.com/repos/Myriad-Dreamin/tinymist/releases/assets/832155234"
 
 [[tools.tombi]]
-version = "1.12.0"
+version = "1.12.4"
 backend = "aqua:tombi-toml/tombi"
 specifiers = ["latest"]
 
 [tools.tombi."platforms.linux-x64"]
-checksum = "sha256:54dc0e8041b5e0cf4e8ad51687789a88c251cc478f299899bf0d2a2a7dc9b474"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856061035"
+checksum = "sha256:29fd93753c61cef4cbf001b3fceab524087985ed320631dc486797063f142b53"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.4/tombi-cli-1.12.4-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/931802946"
 provenance = "github-attestations"
 
 [[tools.trufflehog]]
-version = "3.100.2"
+version = "3.101.0"
 backend = "aqua:trufflesecurity/trufflehog"
 specifiers = ["latest"]
 
 [tools.trufflehog."platforms.linux-x64"]
-checksum = "sha256:95768c11ecada399e88df145e9ea00fee3a83f473a63498892b492b168b06ee6"
-url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/896622615"
+checksum = "sha256:6e23e5a51c4be627243c31300c3b00f0aa8582d8de691c6be1d0a0b4e4108b67"
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.101.0/trufflehog_3.101.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/924075549"
 
 [[tools.typst]]
 version = "0.15.1"
@@ -418,14 +399,14 @@ url = "https://github.com/xo/usql/releases/download/v0.21.6/usql-0.21.6-linux-am
 url_api = "https://api.github.com/repos/xo/usql/releases/assets/582302121"
 
 [[tools.zellij]]
-version = "0.46.1"
+version = "0.46.2"
 backend = "aqua:zellij-org/zellij"
 specifiers = ["latest"]
 
 [tools.zellij."platforms.linux-x64"]
-checksum = "sha256:5bbfb977f383b78e9c3cc9342511f9a84d05f2283fb53f158737dcea2d59e2a6"
-url = "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zellij-org/zellij/releases/assets/786116478"
+checksum = "sha256:dee6c1c6d0b22200f6e1dac1a35aef7417e4a67dcfcf1eb2f8b74c818224f810"
+url = "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zellij-org/zellij/releases/assets/927019398"
 
 [[tools.zoxide]]
 version = "0.11.0"

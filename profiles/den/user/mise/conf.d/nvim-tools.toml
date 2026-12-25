@@ -3,7 +3,6 @@
 "dotnet:roslyn-language-server" = { version = "latest", prerelease = true }
 "github:neocmakelsp/neocmakelsp" = "latest"
 "github:JCWasmx86/MesonLSP" = "latest"
-"github:rust-glancer/rust-glancer" = "latest"
 lua-language-server = "latest"
 
 # fmt
